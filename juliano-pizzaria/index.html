@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Juliano Pizzaria no Centro de Sertânia - PE. Especialista em esfirras salgadas, doces e pizzas com delivery rápido pelo WhatsApp." />
+  <meta name="theme-color" content="#1e1e24" />
+  <title>Juliano Pizzaria | Esfirras &amp; Pizzas em Sertânia - PE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrapper">
+      <a href="#inicio" class="logo">
+        <img src="images/logo.jpg" alt="Logo Juliano Pizzaria" style="height:64px;width:auto;border-radius:14px;background:transparent;" />
+        <span class="logo-text">Juliano Pizzaria</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="openCartBtn" aria-label="Abrir carrinho">
+          🛒 <span id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="tag">📍 Rua Jeóvaci Dantas, Centro — Sertânia - PE</span>
+          <h1>Esfirras quentinhas e pizzas irresistíveis.</h1>
+          <p>
+            Massa macia, recheios caprichados e opções salgadas e doces que todo mundo ama. Peça online com entrega rápida no Centro e bairros de Sertânia!
+          </p>
+          <div class="hero-buttons">
+            <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
+            <a href="#contato" class="btn btn-outline">Localização &amp; Contato</a>
+          </div>
+          <div class="hero-highlights">
+            <div><strong>🥟 Esfirras Salgadas</strong><span>7 sabores clássicos</span></div>
+            <div><strong>🍫 Esfirras Doces</strong><span>Prestígio, Chocolate e M&amp;M</span></div>
+            <div><strong>🛵 Delivery</strong><span>Rápido no WhatsApp</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="images/esfirras-salgadas.jpg" alt="Esfirras Salgadas e Doces" class="hero-card-img" />
+          <div class="hero-card-inner">
+            <span class="offer-label">Combo da Noite</span>
+            <h2>Esfirras Salgadas + Doces</h2>
+            <p>Monte seu pedido com esfirras de Frango com Catupiry, Calabresa e Chocolate.</p>
+            <div class="price-row">
+              <span class="price">A partir de R$ 5,00</span>
+              <a href="#cardapio" class="btn btn-accent btn-sm">Escolher Sabores</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cardapio">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Cardápio</span>
+          <h2>Esfirras Salgadas &amp; Doces</h2>
+          <p>Adicione ao carrinho e envie seu pedido pronto para o WhatsApp.</p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="search-box">
+            <input type="search" id="searchInput" placeholder="Buscar esfirra ou sabor..." aria-label="Buscar no cardápio" />
+          </div>
+          <div class="filter-tabs" role="tablist">
+            <button class="tab active" data-category="todos">Todos</button>
+            <button class="tab" data-category="pizzas">Pizzas</button>
+            <button class="tab" data-category="salgadas">Esfirras Salgadas</button>
+            <button class="tab" data-category="doces">Esfirras Doces</button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Pizzas -->
+          <article class="menu-item" data-category="pizzas">
+            <img src="images/pizza.jpg" alt="Pizza de Calabresa" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Pizza de Calabresa</h3><p>Molho de tomate, mussarela, calabresa fatiada, cebola e orégano.</p></div><div class="item-footer"><span class="price">R$ 35,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Pizza de Calabresa" data-price="35.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="pizzas">
+            <img src="images/pizza.jpg" alt="Pizza de Mussarela" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Pizza de Mussarela</h3><p>Molho de tomate, generosa camada de mussarela, tomate e orégano.</p></div><div class="item-footer"><span class="price">R$ 32,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Pizza de Mussarela" data-price="32.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="pizzas">
+            <img src="images/pizza.jpg" alt="Pizza Frango com Catupiry" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Pizza Frango com Catupiry</h3><p>Frango desfiado temperado coberto com Catupiry cremoso e mussarela.</p></div><div class="item-footer"><span class="price">R$ 38,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Pizza Frango com Catupiry" data-price="38.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="pizzas">
+            <img src="images/pizza.jpg" alt="Pizza 4 Queijos" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Pizza 4 Queijos</h3><p>Mussarela, provolone, parmesão e catupiry gratinados.</p></div><div class="item-footer"><span class="price">R$ 38,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Pizza 4 Queijos" data-price="38.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="pizzas">
+            <img src="images/pizza.jpg" alt="Pizza Tamanho Trem" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Pizza Tamanho Trem (Família)</h3><p>Tamanho gigante para dividir em vários sabores com a galera.</p></div><div class="item-footer"><span class="price">R$ 65,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Pizza Tamanho Trem (Família)" data-price="65.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="salgadas">
+            <img src="images/esfirras-salgadas.jpg" alt="Esfirra de Queijo" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Esfirra de Queijo</h3><p>Mussarela derretida na massa macia.</p></div><div class="item-footer"><span class="price">R$ 5,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Esfirra de Queijo" data-price="5.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="salgadas">
+            <img src="images/esfirras-salgadas.jpg" alt="Esfirra de Calabresa" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Esfirra de Calabresa</h3><p>Calabresa selecionada com cebola e mussarela.</p></div><div class="item-footer"><span class="price">R$ 5,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Esfirra de Calabresa" data-price="5.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="salgadas">
+            <img src="images/esfirras-salgadas.jpg" alt="Esfirra Bauru" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Esfirra Bauru</h3><p>Presunto, queijo mussarela e tomate fresco.</p></div><div class="item-footer"><span class="price">R$ 5,50</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Esfirra Bauru" data-price="5.50">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="salgadas">
+            <img src="images/esfirras-salgadas.jpg" alt="Esfirra 4 Queijos" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Esfirra 4 Queijos</h3><p>Combinação cremosa de quatro queijos.</p></div><div class="item-footer"><span class="price">R$ 6,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Esfirra 4 Queijos" data-price="6.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="salgadas">
+            <img src="images/esfirras-salgadas.jpg" alt="Esfirra de Frango" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Esfirra de Frango</h3><p>Frango desfiado temperado na medida certa.</p></div><div class="item-footer"><span class="price">R$ 5,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Esfirra de Frango" data-price="5.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="salgadas">
+            <img src="images/esfirras-salgadas.jpg" alt="Esfirra Frango com Catupiry" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Esfirra Frango com Catupiry</h3><p>Frango desfiado com cobertura cremosa de Catupiry.</p></div><div class="item-footer"><span class="price">R$ 6,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Esfirra Frango com Catupiry" data-price="6.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="salgadas">
+            <img src="images/esfirras-salgadas.jpg" alt="Esfirra Napolitana" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Esfirra Napolitana</h3><p>Mussarela derretida com rodelas de tomate e orégano.</p></div><div class="item-footer"><span class="price">R$ 5,50</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Esfirra Napolitana" data-price="5.50">+ Adicionar</button></div></div>
+          </article>
+
+          <article class="menu-item" data-category="doces">
+            <img src="images/esfirras-doces.jpg" alt="Esfirra de Prestígio" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Esfirra de Prestígio</h3><p>Chocolate cremoso com coco ralado.</p></div><div class="item-footer"><span class="price">R$ 6,50</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Esfirra de Prestígio" data-price="6.50">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="doces">
+            <img src="images/esfirras-doces.jpg" alt="Esfirra de Chocolate" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Esfirra de Chocolate</h3><p>Chocolate ao leite derretido na massa assada.</p></div><div class="item-footer"><span class="price">R$ 6,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Esfirra de Chocolate" data-price="6.00">+ Adicionar</button></div></div>
+          </article>
+          <article class="menu-item" data-category="doces">
+            <img src="images/esfirras-doces.jpg" alt="Esfirra de M&amp;M" class="menu-img" loading="lazy" />
+            <div class="menu-body"><div class="item-info"><h3>Esfirra de M&amp;M</h3><p>Chocolate cremoso coberto com confeitos M&amp;M.</p></div><div class="item-footer"><span class="price">R$ 7,00</span><button class="btn btn-primary btn-sm add-to-cart" data-name="Esfirra de M&amp;M" data-price="7.00">+ Adicionar</button></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sobre">
+      <div class="container about-grid">
+        <div>
+          <span class="tag">Sobre Nós</span>
+          <h2>Sabor que conquista no Centro de Sertânia</h2>
+          <p>Na <strong>Juliano Pizzaria</strong>, preparamos esfirras salgadas e doces fresquinhas todas as noites para você saborear com a família e os amigos.</p>
+        </div>
+        <div class="info-box">
+          <h3>Horário de Funcionamento</h3>
+          <ul><li><span>Terça a Domingo</span><strong>18:00 – 23:30</strong></li></ul>
+          <p class="address">📍 Rua Jeóvaci Dantas, Centro — Sertânia - PE</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-info-card">
+          <span class="tag">Localização &amp; Avaliação</span>
+          <h2>Visite ou peça pelo WhatsApp</h2>
+          <div class="contact-actions" style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+            <a href="https://www.instagram.com/pizza_s_juliano" target="_blank" rel="noopener" class="btn btn-primary">
+              📸 Instagram @pizza_s_juliano
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Juliano+Pizzaria+Sertania+PE" target="_blank" rel="noopener" class="btn btn-outline">
+              ⭐ Avaliar no Google
+            </a>
+          </div>
+          <div class="map-wrapper">
+            <iframe title="Mapa Juliano Pizzaria" src="https://maps.google.com/maps?q=Rua+Jeovaci+Dantas,+Sertania+-+PE&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Enviar Mensagem</h3>
+          <div class="form-group"><label for="contactName">Seu nome</label><input type="text" id="contactName" required placeholder="Ex: Ana" /></div>
+          <div class="form-group"><label for="contactMessage">Pedido ou Dúvida</label><textarea id="contactMessage" rows="4" required placeholder="Digite seu pedido..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-full">Enviar no WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><p>© 2026 Juliano Pizzaria — Sertânia, PE.</p></div></footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header"><h3>Seu Pedido</h3><button id="closeCartBtn" aria-label="Fechar">✕</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Seu carrinho está vazio.</p></div>
+    <div class="cart-footer"><div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div><button class="btn btn-primary btn-full" id="checkoutBtn">Finalizar no WhatsApp</button></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5587991817868?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Juliano%20Pizzaria." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.125 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5-4.375-5.156-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375s.406 0 .578.016c.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.328.391-.469.516-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
